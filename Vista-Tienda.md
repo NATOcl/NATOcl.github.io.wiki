@@ -1,0 +1,1 @@
+<img width="600" alt="Diagrama de flujo de navegación" src="https://github.com/user-attachments/assets/c0b50953-ca6e-493a-88f5-8bbd946e4885" />
