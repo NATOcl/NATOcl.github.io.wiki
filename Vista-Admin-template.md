@@ -1,0 +1,1 @@
+<img width="600" alt="DSY1104 Evaluación Parcial 2 - Anexo 1 Instrucciones-10_page-0001" src="https://github.com/user-attachments/assets/4f687353-5c39-4e72-a967-17fa51ade471" />
